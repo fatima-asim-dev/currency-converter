@@ -133,7 +133,7 @@ A clean run ends with `Your code has been rated at 10.00/10`.
 
 **Fatima Asim**
 
-- GitHub: https://github.com/fatimabuttasim
+- GitHub: https://github.com/fatima-asim-dev
 - LinkedIn: https://linkedin.com/in/fatima-asim-69291543a
 
 ## License
